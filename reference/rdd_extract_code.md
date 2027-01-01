@@ -168,7 +168,7 @@ cat(substr(code, 1, 1000))
 # \donttest{
 # set cache directory for `rdocdump`
 rdd_set_cache_path(paste0(tempdir(), "/rdocdump_cache"))
-#> rdocdump.cache_path set to: /tmp/RtmpC8G3uK/rdocdump_cache
+#> rdocdump.cache_path set to: /tmp/RtmpDvgYKz/rdocdump_cache
 
 local({
 code_with_roxygen <- rdd_extract_code(
@@ -181,7 +181,7 @@ cat(substr(code_with_roxygen, 1, 1000))
 })
 #> Fetching package source from CRAN...
 #> 
-#> ✔ Updated metadata database: 3.59 MB in 8 files.
+#> ✔ Updated metadata database: 3.94 MB in 8 files.
 #> 
 #> ℹ Updating metadata database
 #> ✔ Updating metadata database ... done

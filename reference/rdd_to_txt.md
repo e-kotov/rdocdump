@@ -137,7 +137,7 @@ docs <- rdd_to_txt("splines")
 cat(substr(docs, 1, 500))
 #> DESCRIPTION:
 #> Package: splines
-#> Version: 4.6.0
+#> Version: 4.6.2
 #> Priority: base
 #> Imports: graphics, stats
 #> Title: Regression Spline Functions and Classes
@@ -146,7 +146,7 @@ cat(substr(docs, 1, 500))
 #> Maintainer: R Core Team <do-use-Contact-address@r-project.org>
 #> Contact: R-help mailing list <r-help@r-project.org>
 #> Description: Regression spline functions and classes.
-#> License: Part of R 4.6.0
+#> License: Part of R 4.6.2
 #> Suggests: Matrix, methods
 #> NeedsCompilation: yes
 #> Encoding: UTF-8
